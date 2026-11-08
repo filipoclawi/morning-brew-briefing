@@ -26,15 +26,16 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(len(self.by_end['2026-10-30']['cards']), 5)
         self.assertIn('Week-to-date', self.by_end['2026-10-30']['coverage'])
         self.assertIn('October 25', self.by_end['2026-10-30']['coverage'])
-        self.assertEqual(sum(e['sourceCount'] for e in self.data), sum(e['sourceCount'] for e in self.old) + 12)
+        self.assertEqual(sum(e['sourceCount'] for e in self.data if e['end'] <= '2026-10-30'), sum(e['sourceCount'] for e in self.old) + 12)
 
     def test_current_root_and_archive_are_identical(self):
-        self.assertEqual(self.data[-1]['end'], '2026-10-30')
+        latest = self.data[-1]
         root = (ROOT / 'index.html').read_text()
-        archive = (ROOT / 'editions/2026-10-30/index.html').read_text()
+        archive = (ROOT / f'editions/{latest["end"]}/index.html').read_text()
         self.assertEqual(root.replace('./styles.css', '../../styles.css').replace('href="./editions/', 'href="../../editions/'), archive)
-        self.assertIn('Week-to-date', root)
-        self.assertIn('5 developments.', root)
+        if latest.get('status') == 'partial':
+            self.assertIn('Week-to-date', root)
+        self.assertIn(f'{len(latest["cards"])} developments.', root)
 
     def test_new_cards_have_clean_matching_issue_links(self):
         permitted = {'https://www.morningbrew.com/issues/' + slug for slug in (

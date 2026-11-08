@@ -356,5 +356,73 @@
         "duration": "Read time not supplied"
       }
     ]
+  },
+  {
+    "end": "2026-11-06",
+    "start": "2026-10-31",
+    "sourceCount": 7,
+    "status": "completed",
+    "cutoff": "2026-11-08T10:00:53+01:00",
+    "coverage": "Completed Saturday–Friday edition. All seven daily issues dated October 31–November 6 were reviewed, including the November 1 Endurance Brew special and a previously missing November 4 issue. The special was reviewed but adds no standalone card after weekly ranking; repeated stories, promotions and lower-signal items are omitted.",
+    "cards": [
+      {
+        "title": "AI’s buildout faces a political and market reset",
+        "summary": "The November 4–6 issues report Democratic control of Congress, local data-centre restrictions and governors promising moratoriums. The Nasdaq then fell 5.52% as investors repriced AI suppliers; campaign promises are not enacted nationwide bans, but add permitting risk to existing spending concerns.",
+        "url": "https://www.morningbrew.com/issues/panicky-vibes",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Binance’s hack exposes recruiting as an attack surface",
+        "summary": "The October 31 issue reports a $6.3 billion theft. By November 4, Binance said fake job interviews and developer tools had delivered malware, and 98% of stolen assets had been replenished—not necessarily recovered from the attackers. The account highlights engineering-access risk beyond exchange reserves.",
+        "url": "https://www.morningbrew.com/issues/blue-tsunami",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "ACA premiums rise as insurers retreat",
+        "summary": "The November 2 issue reports higher 2027 premiums and 11 insurers wholly or partly exiting ACA marketplaces, including Cigna’s withdrawal from all 11 states it served. Expired enhanced subsidies and rising medical costs squeeze affordability; departures by healthier members can further weaken insurers’ risk pools.",
+        "url": "https://www.morningbrew.com/issues/more-mustard",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "CVS plans a retail-pharmacy separation",
+        "summary": "CVS announced plans to spin off 9,000 pharmacies in the first half of 2028, while retaining Aetna and Caremark, according to the November 5 issue. Regulatory pressure over pharmacy-benefit managers owning pharmacies raises structural risk; the proposed separation is not yet completed.",
+        "url": "https://www.morningbrew.com/issues/downvoting-data-centers",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Marvell makes a $115 billion optical-infrastructure bet",
+        "summary": "The November 3 issue reports Marvell’s agreement to buy Lumentum for $115 billion including debt. Optical links would deepen its AI-infrastructure exposure, but both stocks fell after the announcement: a large acquisition commitment is not proof that future data-centre demand will justify the price.",
+        "url": "https://www.morningbrew.com/issues/putting-it-to-a-vote",
+        "duration": "Read time not supplied"
+      }
+    ]
+  },
+  {
+    "end": "2026-11-13",
+    "start": "2026-11-07",
+    "sourceCount": 1,
+    "status": "partial",
+    "cutoff": "2026-11-08T10:00:53+01:00",
+    "coverage": "Partial week-to-date edition: one available issue, dated November 7, reviewed through the stated cutoff. This is not a completed November 7–13 week; the source remains retained for finalization.",
+    "cards": [
+      {
+        "title": "Stronger hiring complicates the rates outlook",
+        "summary": "The November 7 issue reports 165,000 additional US jobs in October, upward revisions to August and September, and unemployment edging down to 4.1%. Labour-market resilience gives the Fed another input for its next meeting; the report itself is not an interest-rate decision.",
+        "url": "https://www.morningbrew.com/issues/so-long-cybertruck",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Tesla redirects Cybertruck capacity toward autonomy",
+        "summary": "Tesla plans to end Cybertruck production by mid-2027 to make room for Cybercab, according to the November 7 issue. Disappointing pickup sales make the shift commercially significant, but a planned nationwide autonomous rollout is not evidence that deployment or profitability is assured.",
+        "url": "https://www.morningbrew.com/issues/so-long-cybertruck",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Fox closes its $22 billion Roku acquisition",
+        "summary": "The November 7 issue reports that Fox completed its $22 billion purchase of Roku and pledged to keep the platform open. Completion changes ownership immediately; continued openness remains a company commitment rather than a guarantee about future distribution policy.",
+        "url": "https://www.morningbrew.com/issues/so-long-cybertruck",
+        "duration": "Read time not supplied"
+      }
+    ]
   }
 ]
