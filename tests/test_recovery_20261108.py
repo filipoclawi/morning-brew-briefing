@@ -19,16 +19,16 @@ class NovemberRecoveryTests(unittest.TestCase):
    self.assertEqual(remove_nav(before),remove_nav(after))
  def test_reviewed_counts_and_condensed_selection(self):
   self.assertEqual(len(self.data),12)
-  self.assertEqual(sum(e['sourceCount'] for e in self.data),46)
-  self.assertEqual(sum(len(e['cards']) for e in self.data),61)
+  self.assertEqual(sum(e['sourceCount'] for e in self.data),48)
+  self.assertEqual(sum(len(e['cards']) for e in self.data),63)
   complete=self.by_end['2026-11-06'];partial=self.by_end['2026-11-13']
   self.assertEqual((complete['sourceCount'],len(complete['cards']),complete['status']),(7,5,'completed'))
-  self.assertEqual((partial['sourceCount'],len(partial['cards']),partial['status']),(1,3,'partial'))
+  self.assertEqual((partial['sourceCount'],len(partial['cards']),partial['status']),(3,5,'partial'))
   self.assertIn('reviewed but adds no standalone card',complete['coverage'])
   self.assertIn('November 4',complete['coverage'])
   self.assertIn('not a completed',partial['coverage'])
  def test_new_links_and_copy_are_bounded(self):
-  permitted={'panicky-vibes','blue-tsunami','more-mustard','downvoting-data-centers','putting-it-to-a-vote','so-long-cybertruck'}
+  permitted={'panicky-vibes','blue-tsunami','more-mustard','downvoting-data-centers','putting-it-to-a-vote','so-long-cybertruck','jensens-out'}
   for e in self.data[-2:]:
    self.assertEqual(len({c['title'] for c in e['cards']}),len(e['cards']))
    for c in e['cards']:

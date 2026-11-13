@@ -47,10 +47,10 @@ with sync_playwright() as p:
  b.close()
 for f in [r/'index.html',r/'editions.json',r/'styles.css',r/'README.md',*r.glob('editions/*/index.html')]:
  assert not re.search(r'@|Label_\d+|mbuuid|mbcid|utm_|/home/|kid=|ce0ae909|Armin|Hermes',f.read_text(),re.I),f
-assert sum(e['sourceCount'] for e in data)==46
-assert len(data)==12 and sum(len(e['cards']) for e in data)==61
+assert sum(e['sourceCount'] for e in data)==48
+assert len(data)==12 and sum(len(e['cards']) for e in data)==63
 assert data[-1]['end']=='2026-11-13'
-assert {e['end']:e['sourceCount'] for e in data if e['end']>='2026-10-09'}=={'2026-10-09':7,'2026-10-16':7,'2026-10-23':7,'2026-10-30':5,'2026-11-06':7,'2026-11-13':1}
-assert {e['end']:len(e['cards']) for e in data if e['end']>='2026-10-09'}=={'2026-10-09':6,'2026-10-16':7,'2026-10-23':5,'2026-10-30':5,'2026-11-06':5,'2026-11-13':3}
+assert {e['end']:e['sourceCount'] for e in data if e['end']>='2026-10-09'}=={'2026-10-09':7,'2026-10-16':7,'2026-10-23':7,'2026-10-30':5,'2026-11-06':7,'2026-11-13':3}
+assert {e['end']:len(e['cards']) for e in data if e['end']>='2026-10-09'}=={'2026-10-09':6,'2026-10-16':7,'2026-10-23':5,'2026-10-30':5,'2026-11-06':5,'2026-11-13':5}
 (screens/'ui-results.json').write_text(json.dumps(results,indent=2)+'\n')
-print(f'PASS: {len(results)} page/viewport checks; root and 12 archives; 390/1440px; 61 unique cards; 46 source issues; navigation, disclosures, links, privacy; no errors or overflow')
+print(f'PASS: {len(results)} page/viewport checks; root and 12 archives; 390/1440px; 63 unique cards; 48 source issues; navigation, disclosures, links, privacy; no errors or overflow')

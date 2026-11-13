@@ -400,21 +400,36 @@
   {
     "end": "2026-11-13",
     "start": "2026-11-07",
-    "sourceCount": 1,
+    "sourceCount": 3,
     "status": "partial",
-    "cutoff": "2026-11-08T10:00:53+01:00",
-    "coverage": "Partial week-to-date edition: one available issue, dated November 7, reviewed through the stated cutoff. This is not a completed November 7–13 week; the source remains retained for finalization.",
+    "cutoff": "2026-11-13T23:11:00+01:00",
+    "coverage": "Partial week-to-date edition through the stated cutoff, not a completed Saturday–Friday period. Three available issues dated November 7, 12 and 13 were reviewed; November 8–11 are not covered by the reviewed source set. The previously reviewed November 7 issue counts once: its jobs coverage is consolidated with housing, while Tesla and Fox/Roku coverage is preserved. November 12’s Nvidia deliberations are superseded by the November 13 update. Five material developments retained; earlier archive coverage gaps remain unchanged.",
     "cards": [
       {
-        "title": "Stronger hiring complicates the rates outlook",
-        "summary": "The November 7 issue reports 165,000 additional US jobs in October, upward revisions to August and September, and unemployment edging down to 4.1%. Labour-market resilience gives the Fed another input for its next meeting; the report itself is not an interest-rate decision.",
-        "url": "https://www.morningbrew.com/issues/so-long-cybertruck",
+        "title": "Nvidia faces a leadership and financing test",
+        "summary": "The November 13 newsletter reports Jensen Huang’s resignation and CFO Colette Kress’s appointment as interim CEO, following reported personal-conduct controversies. It puts Nvidia’s data-centre lease guarantees at $100 billion and investment holdings above $110 billion, making leadership uncertainty a potential financing risk for the wider AI industry.",
+        "url": "https://www.morningbrew.com/issues/jensens-out",
         "duration": "Read time not supplied"
+      },
+      {
+        "title": "Resilient hiring contrasts with a housing slump",
+        "summary": "The November 7 issue reports 165,000 October jobs, upward August–September revisions and 4.1% unemployment. By November 13, the newsletter reports existing-home sales down 5.5% to a 3.75 million annual rate and mortgage rates above 7%: hiring resilience contrasts with housing weakness, without itself deciding the Fed’s next move.",
+        "url": "https://www.morningbrew.com/issues/jensens-out",
+        "duration": "Read time not supplied",
+        "supportingUrls": [
+          "https://www.morningbrew.com/issues/so-long-cybertruck"
+        ]
       },
       {
         "title": "Tesla redirects Cybertruck capacity toward autonomy",
         "summary": "Tesla plans to end Cybertruck production by mid-2027 to make room for Cybercab, according to the November 7 issue. Disappointing pickup sales make the shift commercially significant, but a planned nationwide autonomous rollout is not evidence that deployment or profitability is assured.",
         "url": "https://www.morningbrew.com/issues/so-long-cybertruck",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "United draws a boundary around agentic commerce",
+        "summary": "The November 13 issue reports that United barred AI agents from booking flights or managing trips, while still allowing flight and fare searches. The airline cited privacy, unintended transactions and possible regulatory conflicts, illustrating that search access does not imply permission to execute purchases.",
+        "url": "https://www.morningbrew.com/issues/jensens-out",
         "duration": "Read time not supplied"
       },
       {
