@@ -18,9 +18,10 @@ class NovemberRecoveryTests(unittest.TestCase):
    remove_nav=lambda text:re.sub(r'<nav aria-label="Weekly editions">.*?</nav>','',text,flags=re.S)
    self.assertEqual(remove_nav(before),remove_nav(after))
  def test_reviewed_counts_and_condensed_selection(self):
-  self.assertEqual(len(self.data),12)
-  self.assertEqual(sum(e['sourceCount'] for e in self.data),48)
-  self.assertEqual(sum(len(e['cards']) for e in self.data),63)
+  recovered=[e for e in self.data if e['end']<='2026-11-13']
+  self.assertEqual(len(recovered),12)
+  self.assertEqual(sum(e['sourceCount'] for e in recovered),48)
+  self.assertEqual(sum(len(e['cards']) for e in recovered),63)
   complete=self.by_end['2026-11-06'];partial=self.by_end['2026-11-13']
   self.assertEqual((complete['sourceCount'],len(complete['cards']),complete['status']),(7,5,'completed'))
   self.assertEqual((partial['sourceCount'],len(partial['cards']),partial['status']),(3,5,'partial'))
@@ -29,7 +30,7 @@ class NovemberRecoveryTests(unittest.TestCase):
   self.assertIn('not a completed',partial['coverage'])
  def test_new_links_and_copy_are_bounded(self):
   permitted={'panicky-vibes','blue-tsunami','more-mustard','downvoting-data-centers','putting-it-to-a-vote','so-long-cybertruck','jensens-out'}
-  for e in self.data[-2:]:
+  for e in (self.by_end['2026-11-06'],self.by_end['2026-11-13']):
    self.assertEqual(len({c['title'] for c in e['cards']}),len(e['cards']))
    for c in e['cards']:
     self.assertIn(c['url'].rsplit('/',1)[-1],permitted)

@@ -16,41 +16,46 @@ with sync_playwright() as p:
   page.on('pageerror', lambda e: errors.append(str(e)))
   page.on('console', lambda m: errors.append(m.text) if m.type=='error' else None)
   for path,e in paths.items():
-   response = page.goto(base+path, wait_until='networkidle')
+   response = page.goto(base+path, wait_until='load')
    if base.startswith('http'): assert response is not None and response.status == 200, path
    assert page.locator('article').count() == len(e['cards'])
+   assert page.locator('article h2').all_text_contents() == [c['title'] for c in e['cards']]
+   assert page.locator('article p').all_text_contents() == [c['summary'] for c in e['cards']]
    assert page.locator('nav a').count() == len(data)
    assert page.locator('nav a[aria-current="page"]').text_content() == e['end']
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'), path
+   assert page.evaluate("[...document.styleSheets].some(s => s.href?.endsWith('/styles.css'))"), path
    assert not errors, errors
-   for a in page.locator('article a').all():
-    assert re.fullmatch(r'https://www\.morningbrew\.com/issues/[a-z0-9-]+', a.get_attribute('href') or '')
+   urls = [a.get_attribute('href') for a in page.locator('article a').all()]
+   assert urls == [url for c in e['cards'] for url in [c['url'],*c.get('supportingUrls',[])]]
+   assert all(re.fullmatch(r'https://www\.morningbrew\.com/issues/[a-z0-9-]+', url or '') for url in urls)
    if e.get('status'):
     assert ('Partial · Week-to-date' if e['status']=='partial' else 'Completed · Saturday–Friday') in (page.locator('header').text_content() or '')
+    assert f'{e["sourceCount"]} source issues considered' in page.locator('header').text_content()
     assert not page.locator('details').evaluate('(e)=>e.open')
     page.locator('details summary').click()
     assert e['coverage'] in page.locator('details').text_content()
     assert page.locator('details').evaluate('(e)=>e.open')
     page.locator('details summary').click()
    target=page.locator('nav a[aria-current="page"]').evaluate('(a)=>a.href')
-   page.goto(target+('index.html' if base.startswith('file:') else ''), wait_until='networkidle')
+   navigated = page.goto(target+('index.html' if base.startswith('file:') else ''), wait_until='load')
+   if base.startswith('http'): assert navigated and navigated.status==200
    assert page.locator('article').count()==len(e['cards'])
    # Follow a distinct edition and return; all editions remain reachable.
    page.locator('nav a:not([aria-current])').first.click()
-   if base.startswith('file:'): page.goto(page.url+'index.html', wait_until='networkidle')
-   else: page.wait_for_load_state('networkidle')
-   assert page.locator('article').count()>0
-   page.goto(base+path,wait_until='networkidle'); page.evaluate('scrollTo(0,0)')
+   if base.startswith('file:'): page.goto(page.url+'index.html', wait_until='load')
+   else: page.wait_for_load_state('load')
+   other = data[-2] if e == data[-1] else data[-1]
+   assert page.locator('nav a[aria-current="page"]').text_content() == other['end']
+   assert page.locator('article').count() == len(other['cards'])
+   page.goto(base+path,wait_until='load'); page.evaluate('scrollTo(0,0)')
+   assert not errors, errors
    page.screenshot(path=str(screens/f'{e["end"]}-{width}.png'),full_page=True)
    results.append({'path':path,'width':width,'cards':len(e['cards']),'http':response.status if response else None,'errors':list(errors),'overflow':False})
   page.close()
  b.close()
 for f in [r/'index.html',r/'editions.json',r/'styles.css',r/'README.md',*r.glob('editions/*/index.html')]:
  assert not re.search(r'@|Label_\d+|mbuuid|mbcid|utm_|/home/|kid=|ce0ae909|Armin|Hermes',f.read_text(),re.I),f
-assert sum(e['sourceCount'] for e in data)==48
-assert len(data)==12 and sum(len(e['cards']) for e in data)==63
-assert data[-1]['end']=='2026-11-13'
-assert {e['end']:e['sourceCount'] for e in data if e['end']>='2026-10-09'}=={'2026-10-09':7,'2026-10-16':7,'2026-10-23':7,'2026-10-30':5,'2026-11-06':7,'2026-11-13':3}
-assert {e['end']:len(e['cards']) for e in data if e['end']>='2026-10-09'}=={'2026-10-09':6,'2026-10-16':7,'2026-10-23':5,'2026-10-30':5,'2026-11-06':5,'2026-11-13':5}
+assert len(data)==len({e['end'] for e in data})
 (screens/'ui-results.json').write_text(json.dumps(results,indent=2)+'\n')
-print(f'PASS: {len(results)} page/viewport checks; root and 12 archives; 390/1440px; 63 unique cards; 48 source issues; navigation, disclosures, links, privacy; no errors or overflow')
+print(f'PASS: {len(results)} page/viewport checks; root and {len(data)} archives; 390/1440px; {sum(len(e["cards"]) for e in data)} unique cards; {sum(e["sourceCount"] for e in data)} source issues; navigation, disclosures, links, privacy; no errors or overflow')

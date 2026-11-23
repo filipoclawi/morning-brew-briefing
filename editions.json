@@ -439,5 +439,54 @@
         "duration": "Read time not supplied"
       }
     ]
+  },
+  {
+    "end": "2026-11-20",
+    "start": "2026-11-14",
+    "status": "completed",
+    "sourceCount": 7,
+    "cutoff": "2026-11-23T07:52:51+01:00",
+    "coverage": "All seven available daily issues dated November 14–20 were reviewed, including the Book Brew editorial special. Five developments were retained; the special did not add a standalone card. Earlier archive coverage is unchanged.",
+    "cards": [
+      {
+        "title": "Anthropic raises $81 billion in its IPO",
+        "summary": "Morning Brew reports that Anthropic raised $81 billion in its Nasdaq IPO and closed its first trading day about 17% above the $83 offer price. The debut did not lift the wider tech market: the Nasdaq fell 2.2% that day.",
+        "url": "https://www.morningbrew.com/issues/more-yachts",
+        "duration": "Read time not supplied",
+        "supportingUrls": [
+          "https://www.morningbrew.com/issues/welcome-to-vice-city"
+        ]
+      },
+      {
+        "title": "Nvidia beats estimates as US chip rules tighten",
+        "summary": "Nvidia’s first earnings report after Jensen Huang’s departure showed revenue up 20% from the prior quarter, with the company forecasting another 12% rise in Q4. Separately, the US tightened rules on advanced chips supplied to overseas data centres serving customers in China and Russia.",
+        "url": "https://www.morningbrew.com/issues/buttloads-of-cash",
+        "duration": "Read time not supplied",
+        "supportingUrls": [
+          "https://www.morningbrew.com/issues/her-majestys-not-so-secret-service"
+        ]
+      },
+      {
+        "title": "Fed minutes point to possible rate hikes",
+        "summary": "The Fed held rates steady in October, but meeting minutes covered by Morning Brew showed broad agreement that hikes would likely be needed in the months ahead to bring inflation back to 2%. The minutes describe officials’ views, not a decision to raise rates.",
+        "url": "https://www.morningbrew.com/issues/welcome-to-vice-city",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "FAA ground stop and Microsoft outage disrupt business",
+        "summary": "A roughly four-hour US ground stop disrupted passenger and cargo flights; a follow-up reported that the FAA was still investigating what triggered the network failure. Separately, a Microsoft outage hit tools including Outlook and Teams in more than 70 countries and territories, according to Downdetector.",
+        "url": "https://www.morningbrew.com/issues/grounded",
+        "duration": "Read time not supplied",
+        "supportingUrls": [
+          "https://www.morningbrew.com/issues/cue-the-music"
+        ]
+      },
+      {
+        "title": "Grand Theft Auto VI draws an estimated $1.5 billion-plus in preorders",
+        "summary": "Rockstar launched Grand Theft Auto VI after two delays. Sensor Tower estimated that preorders exceeded $1.5 billion, a sign of the launch’s scale rather than a confirmed sales figure from the publisher.",
+        "url": "https://www.morningbrew.com/issues/welcome-to-vice-city",
+        "duration": "Read time not supplied"
+      }
+    ]
   }
 ]
