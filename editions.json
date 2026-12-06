@@ -528,5 +528,48 @@
         "duration": "Read time not supplied"
       }
     ]
+  },
+  {
+    "end": "2026-12-04",
+    "start": "2026-11-28",
+    "status": "completed",
+    "sourceCount": 7,
+    "cutoff": "2026-12-06T11:03:17+01:00",
+    "coverage": "Seven issues were reviewed, one for each day from November 28 to December 4. The Traffic Brew and Cooking Brew editorial specials count toward coverage but did not add standalone cards. Five developments were retained; the Nvidia card combines two issues. Earlier archives are unchanged apart from navigation.",
+    "cards": [
+      {
+        "title": "Congress passes an infrastructure permitting bill",
+        "summary": "The December 3 issue reports that Congress passed a bill to speed federal permits for power lines, renewable energy, gas pipelines and data centers. It would limit legal challenges and make data-center operators pay for grid upgrades. The issue described a bill awaiting signature, not a law already in effect.",
+        "url": "https://www.morningbrew.com/issues/reshaping-the-us",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Nvidia faces scrutiny over chip exports",
+        "summary": "Morning Brew reports that Nvidia announced chip-location tracking for international data-center customers and new export-compliance roles. At a Senate hearing later in the week, CEO Jensen Huang acknowledged that some advanced Nvidia chips had been smuggled into China. The testimony did not establish that Nvidia knowingly violated export controls.",
+        "url": "https://www.morningbrew.com/issues/trifecta-of-transgressions",
+        "duration": "Read time not supplied",
+        "supportingUrls": [
+          "https://www.morningbrew.com/issues/a-grill-on-the-hill"
+        ]
+      },
+      {
+        "title": "AI data-center demand lifts Bloom Energy",
+        "summary": "The December 2 issue cites Bloomberg reporting that Bloom Energy committed to supply up to 4.3 gigawatts for a SpaceX data center in Texas. Bloom shares rose sharply, but analysts flagged its ability to scale fuel-cell production. The reported commitment is not capacity already online.",
+        "url": "https://www.morningbrew.com/issues/warren-buffett-dies",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Holiday shoppers put discounts toward essentials",
+        "summary": "The November 30 issue reports that shoppers leaned on discount stores and used holiday promotions to buy essentials. Mastercard Economics Institute expected inflation to account for about half of holiday sales growth, so higher dollar sales would not necessarily mean a matching increase in purchases.",
+        "url": "https://www.morningbrew.com/issues/out-of-pocket",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "An encryption warning rattles crypto markets",
+        "summary": "The December 4 issue reports that the NSA urged organizations handling sensitive national-security data to adopt quantum-resistant encryption. Bitcoin fell as much as 13.5% before partly recovering, the newsletter says. The warning concerned future risks to encrypted data, not a finding that today’s encryption had been broken.",
+        "url": "https://www.morningbrew.com/issues/trifecta-of-transgressions",
+        "duration": "Read time not supplied"
+      }
+    ]
   }
 ]
