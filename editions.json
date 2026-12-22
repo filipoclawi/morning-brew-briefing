@@ -611,5 +611,51 @@
         "duration": "Read time not supplied"
       }
     ]
+  },
+  {
+    "end": "2026-12-18",
+    "start": "2026-12-12",
+    "status": "completed",
+    "sourceCount": 7,
+    "cutoff": "2026-12-22T16:12:08+01:00",
+    "coverage": "Seven Morning Brew issues were reviewed, one for each day from December 12 to 18. The December 13 Last-Minute Gifts Brew editorial special was reviewed but did not add a standalone business story. Repeat coverage was combined into five developments. Earlier archive coverage is unchanged.",
+    "cards": [
+      {
+        "title": "US housing stalls as borrowing costs stay high",
+        "summary": "Morning Brew reports that US homebuilder confidence fell to 24 from 39 a year earlier, while existing-home sales hit their slowest pace in more than 16 years. The Mortgage Bankers Association expects mortgage rates to stay above 7% for two more years; that is a forecast.",
+        "url": "https://www.morningbrew.com/issues/frozen-like-elsa",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "The Netherlands pushes back on proposed chip export controls",
+        "summary": "Morning Brew reports that the Dutch prime minister planned to urge Trump to oppose a bill restricting exports of more chipmaking equipment to China and requiring licences to service machines already there. The proposal could affect ASML and surfaced at the G20 ahead of expected talks on extending the US–China trade truce.",
+        "url": "https://www.morningbrew.com/issues/going-dutch",
+        "duration": "Read time not supplied",
+        "supportingUrls": [
+          "https://www.morningbrew.com/issues/digitally-conflicted"
+        ]
+      },
+      {
+        "title": "Senators press Lutnick over delays enforcing chip export controls",
+        "summary": "Morning Brew reports that senators questioned Commerce Secretary Howard Lutnick about why the US took 18 months to add distributor Megaspeed to its trade blacklist. Lawmakers challenged his claim that Nvidia’s own no-sale list served the same purpose: it did not restrict sales by other US suppliers.",
+        "url": "https://www.morningbrew.com/issues/lutnicks-defense",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Big US bank stocks slide as investors weigh cyber risk",
+        "summary": "Morning Brew reports that eight of the ten largest US banks had seen their shares drop at least 20% from recent highs. The newsletter pointed to concerns about cyber risk and expectations of higher interest rates; the sell-off was not evidence that banks were failing.",
+        "url": "https://www.morningbrew.com/issues/love-da-movies",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "New York City Council passes delivery bill aimed at Amazon",
+        "summary": "Morning Brew reports that the council voted 41–8 for a bill that would tighten delivery safety standards and require greater independence for subcontractors. Amazon would still have several delivery options, including hiring drivers directly. As of the December 18 issue, the mayor had yet to sign it.",
+        "url": "https://www.morningbrew.com/issues/lutnicks-defense",
+        "duration": "Read time not supplied",
+        "supportingUrls": [
+          "https://www.morningbrew.com/issues/primed-for-change"
+        ]
+      }
+    ]
   }
 ]
