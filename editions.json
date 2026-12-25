@@ -657,5 +657,49 @@
         ]
       }
     ]
+  },
+  {
+    "end": "2026-12-25",
+    "start": "2026-12-19",
+    "status": "partial",
+    "sourceCount": 4,
+    "cutoff": "2026-12-25T23:10:53+01:00",
+    "coverage": "Week-to-date through the stated cutoff, not a completed week. Four available Inbox issues dated December 20 and December 22–24 were reviewed, including the Toy Brew editorial special. December 19 and 21 are not covered by this source set; the December 24 issue announced no newsletter on December 25. Repeat chip-policy coverage was combined into one of five developments. Earlier archive coverage is unchanged.",
+    "cards": [
+      {
+        "title": "Congress tightens the chip-export bill; Trump signals resistance",
+        "summary": "Morning Brew reports that Congress unanimously passed tighter AI-chip export controls, but Trump had not signed the bill and suggested a veto. China threatened retaliation, while the US and China extended their trade truce by six months; this was not yet an enacted export ban.",
+        "url": "https://www.morningbrew.com/issues/harry-potter-and-the-corporate-behemoth",
+        "duration": "Read time not supplied",
+        "supportingUrls": [
+          "https://www.morningbrew.com/issues/low-key-giving-slop",
+          "https://www.morningbrew.com/issues/you-may-kiss-the-bot"
+        ]
+      },
+      {
+        "title": "Core US inflation reaches 3.4% despite headline relief",
+        "summary": "The December 24 newsletter reports that November core PCE inflation reached a three-year high of 3.4%, even as cheaper gasoline eased headline inflation and consumer spending strengthened. Persistent underlying price pressure complicates the Federal Reserve’s path back to its 2% target.",
+        "url": "https://www.morningbrew.com/issues/harry-potter-and-the-corporate-behemoth",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Childcare proposal would redirect an already stretched subsidy",
+        "summary": "Morning Brew reports a proposal to let some married stay-at-home parents receive support from the $12 billion Child Care and Development Fund. No funding increase was proposed, raising the prospect of less support for working single parents; this was a proposed eligibility change, not an implemented benefit.",
+        "url": "https://www.morningbrew.com/issues/you-may-kiss-the-bot",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "FTC sues Roblox over child-safety representations",
+        "summary": "Morning Brew reports that the FTC sued Roblox and its CEO, alleging that the platform misled parents about safeguards while prioritising engagement and revenue. Roblox disputed the claims and denied wrongdoing; the complaint is an allegation, not a court finding.",
+        "url": "https://www.morningbrew.com/issues/low-key-giving-slop",
+        "duration": "Read time not supplied"
+      },
+      {
+        "title": "Adult buyers reshape the toy market",
+        "summary": "Toy Brew cites Circana data showing that childless households accounted for more than half of toy sales in the first half of 2026, while adult purchases grew 25%. Collectibles and nostalgia are broadening the industry’s customer base beyond children, supporting demand as birth rates decline.",
+        "url": "https://www.morningbrew.com/issues/toy-brew",
+        "duration": "Read time not supplied"
+      }
+    ]
   }
 ]

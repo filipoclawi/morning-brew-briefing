@@ -29,6 +29,10 @@ with sync_playwright() as p:
    urls = [a.get_attribute('href') for a in page.locator('article a').all()]
    assert urls == [url for c in e['cards'] for url in [c['url'],*c.get('supportingUrls',[])]]
    assert all(re.fullmatch(r'https://www\.morningbrew\.com/issues/[a-z0-9-]+', url or '') for url in urls)
+   assert page.locator('article').evaluate_all("""cards => cards.every(card => {
+    const links = [...card.querySelectorAll('a')].map(a => a.getBoundingClientRect());
+    return links.every((box, i) => i === 0 || box.top >= links[i-1].bottom + 7);
+   })"""), 'Supporting source links must have visible vertical separation'
    if e.get('status'):
     assert ('Partial · Week-to-date' if e['status']=='partial' else 'Completed · Saturday–Friday') in (page.locator('header').text_content() or '')
     assert f'{e["sourceCount"]} source issues considered' in page.locator('header').text_content()
